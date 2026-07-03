@@ -19,7 +19,7 @@ Given a target position → compute the joint angles needed to reach it.
 
 ## Progress
 - [x] Day 1: Math foundation
-- [ ] Day 2: FK implementation + visualization
+- [x] Day 2: FK implementation + visualization
 - [ ] Day 3: 3D FK
 - [ ] Day 4: Analytical IK
 - [ ] Day 5: Jacobian IK
